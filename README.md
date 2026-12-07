@@ -22,6 +22,16 @@ The text has been previously used in other annotation projects, notably the Pers
 
 The PAMR corpus and annotation guidelines are available at [https://github.com/Persian-AMR](https://github.com/Persian-AMR).
 
+
+## Inter-Annotator Agreement (IAA)
+
+Inter-annotator agreement was evaluated on six contiguous text blocks drawn from Chapters 1, 3, 8, 10, 21, and 26 of *The Little Prince*, comprising approximately 176 sentences (11.3% of the corpus).
+
+The initial agreement was 95.7% CoNLL F1, increasing to 98.3% after discussion and adjudication.
+
+Following adjudication, similar annotation inconsistencies were identified and corrected throughout the corpus. Both agreement scores were calculated exclusively on the jointly annotated subset.
+
+
 ## License
 
 In accordance with the license of the source corpus, Persian CorefUD © 2026 is licensed under Creative Commons
